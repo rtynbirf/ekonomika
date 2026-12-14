@@ -1,0 +1,3 @@
+# CODEOWNERS тела «ekonomika» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
